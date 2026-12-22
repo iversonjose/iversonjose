@@ -1,55 +1,81 @@
-<img src="board.svg" width="100%" alt="Departures board for Iverson Jose, AI and cloud engineer in Cape Town. GLC learning platform: in service. Moodle on AWS: boarding. Work rights assistant: scheduled. Incident triage agent: scheduled.">
+<img src="hero.svg" width="100%" alt="Iverson Jose, AI and cloud engineer in Cape Town. I build AI and cloud systems that hold up. 1,000+ people learn on a platform I run. 3 local businesses I've built for. Passion Award at GLC in 2026 for that platform.">
 
-### When a flight goes wrong, I'm the person rebooking the passengers. I also build and run the systems people depend on.
+I run a live training platform at GLC, a Lufthansa Group company, and build websites for local businesses. Next up: three public cloud and AI projects, each with published results.
 
-I've worked in airline operations since 2024, so I know what a system failure feels like for the person waiting on it.
+**Open to** cloud and AI engineering roles, in Cape Town or remote. **Reach me on** [LinkedIn](https://linkedin.com/in/iverson-jose).
 
-**Looking for:** cloud and AI engineering roles, in Cape Town or remote · [LinkedIn](https://linkedin.com/in/iverson-jose)
+## Real work
 
-## In service
+### GLC: 1,000+ people learn on a platform I run
 
-**Learning platform at GLC, a Lufthansa Group company.** I run the Moodle platform that staff use for recurring training and certification.
+GLC staff keep their training and certifications current on Moodle. I keep Moodle running.
 
-- Led its migration to a new server, delivered in October 2026
-- Look after the Linux server and database, and write its custom PHP plugins and theme
-- Received GLC's Passion Award for this work in November 2026
+- **Moved it to a new server**, delivered in October 2026
+- **Run it day to day:** Linux, upgrades, security and support
+- **Write its theme and plugins** in PHP
+- **Won GLC's Passion Award** in November 2026 for this work
 
-The code is private, but I'm happy to talk through the decisions.
+### Businesses I've built for
 
-## Boarding
+| Business | What I built | With |
+|---|---|---|
+| **Du Toit's Mobile Auto** | Rebuilt a mobile mechanic's website, fixed its hosting and domain, and designed a safety system for staff who go to call-outs alone | Next.js, TypeScript, Vercel |
+| **UCan Fitness** | A website for a trainer who runs workplace sessions, built to bring in more trial sign-ups | Website design and build |
+| **Imbovane** | A business consultancy's website, and the screens for a portal where clients sign off documents *(in progress)* | Next.js, React, Turborepo |
 
-Each project has to answer one question with a number.
+This code belongs to GLC and the clients, so it isn't public. The projects below will be.
 
-- **Moodle on AWS** (building now): if I kill a server during a load test, how long until learners are back?<br>*Terraform, two availability zones, GitHub Actions*
-- **Work rights assistant** (next): how often does it answer South African labour questions correctly, and does it refuse when the law doesn't say?<br>*Retrieval with sources, evals that can block a release*
-- **Incident triage agent** (after that): if I break the system in 15 known ways, how many causes can it find?<br>*Read-only access, and a person approves every fix*
+## Projects
 
-## Flight recorder
+### 1. Moodle on AWS that survives a server failure
 
-Problems I've hit, and decisions I'd defend.
+*Designed. Build starts January 2027.*
 
-- **The hosting couldn't run the site.** A client's new Next.js site needed a server and their hosting couldn't provide one. I moved it to hosting that could. Now I check the hosting before I choose the framework.
-- **Kubernetes was the impressive choice.** For Moodle on AWS I chose virtual servers with auto scaling, because one application doesn't justify running a cluster.
+<img src="failover.svg" width="100%" alt="Animation of the design: learners reach two servers that share one database. Server A fails, Server B carries on, and a replacement starts by itself.">
 
-## Client work
+**How I'll prove it:** kill a server under load, restore the database, rebuild everything from code, then publish the times and the cost.<br>
+**Stack:** Terraform, AWS, GitHub Actions, CloudWatch
 
-- **Du Toit's Mobile Auto:** rebuilt a mobile mechanic's website in Next.js and TypeScript, with automated tests
-- **UCan Fitness:** built a trainer's website, aimed at getting more trial sign-ups
-- **Imbovane:** a business consultancy's website, plus screens for a client portal (in progress)
+### 2. Workplace rights assistant
 
-## Skills, by how I got them
+*Next.*
 
-- **On real work:** Linux, PHP, Moodle, MySQL, TypeScript, React, Next.js, Azure, DNS
-- **In my own projects and studies:** JavaScript, Node.js, Express, MongoDB, Java
-- **Learning by building:** AWS, Terraform, Docker, Python, retrieval and evals
+Helps South African workers find what the law says about leave, notice and dismissal. If it has no source, it gives no answer.
 
-**AWS:** Certified AI Practitioner (2026). Solutions Architect Associate exam booked for January 2027, then Generative AI Developer Professional and Solutions Architect Professional.<br>
-**Degree:** BSc Computer Science at Eduvos, in progress.
+**How I'll prove it:** 100 questions with known answers, scored against a free AI tool, including where the free one wins.<br>
+**Stack:** Python, Next.js, Amazon Bedrock
 
-## Build something with me
+### 3. Incident triage agent
 
-- **You know AWS well?** Tell me what will break first in my Moodle design.
-- **You work in HR or labour law?** Send me a question workers often get wrong answers to.
-- **You maintain an open-source project?** Point me at a bug or a gap in the docs.
+*Planned.*
 
-[Open an issue](https://github.com/iversonjose/iversonjose/issues) or message me on [LinkedIn](https://linkedin.com/in/iverson-jose).
+Reads the logs from project 1, names the likely cause and suggests a fix. It can't change anything, and a person approves every step.
+
+**How I'll prove it:** plant 15 known faults, including an attack hidden in the logs, and publish how many it finds.<br>
+**Stack:** Python, Amazon Bedrock AgentCore, CloudWatch
+
+## What I work with
+
+- **Used in real work:** TypeScript, JavaScript, PHP, SQL, React, Next.js, Tailwind CSS, Moodle, Linux, Azure, Git
+- **Comfortable with:** Python, Java, Node.js, Laravel, AWS, networking, Docker, retrieval (RAG)
+- **Learning now:** Terraform, GitHub Actions, Kubernetes, C++, AI evaluation, AI agents, Amazon Bedrock
+
+## Certifications and studies
+
+| | Status |
+|---|---|
+| **AWS AI Practitioner** | Earned, 2026 |
+| **AWS Solutions Architect Associate** | Exam in January 2027 |
+| **AWS Solutions Architect Professional** | On my path |
+| **AWS Generative AI Developer Professional** | On my path |
+| **BSc Computer Science, Eduvos** | In progress |
+
+## Got an idea? Let's build it
+
+You don't have to be hiring.
+
+- **Join a hackathon with me.** I'm looking for teams around Cape Town.
+- **Work on my projects.** Test them, question them, and add to them as they go public.
+- **Learn together.** Students and self-taught developers are welcome here.
+
+[Start a conversation](https://github.com/iversonjose/iversonjose/issues) or message me on [LinkedIn](https://linkedin.com/in/iverson-jose).
