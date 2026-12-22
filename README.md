@@ -1,4 +1,4 @@
-<img src="assets/board.svg" width="100%" alt="Departures board for Iverson Jose, AI and cloud engineer in Cape Town. GLC learning platform: in service. Moodle on AWS: boarding. Work rights assistant: scheduled. Incident triage agent: scheduled.">
+<img src="board.svg" width="100%" alt="Departures board for Iverson Jose, AI and cloud engineer in Cape Town. GLC learning platform: in service. Moodle on AWS: boarding. Work rights assistant: scheduled. Incident triage agent: scheduled.">
 
 ### When a flight goes wrong, I'm the person rebooking the passengers. I also build and run the systems people depend on.
 
