@@ -8,8 +8,8 @@ I run a live training platform at GLC, a Lufthansa Group company, and build webs
 
 ### GLC: 1,000+ people learn on a platform I run
 
-GLC staff keep their training and certifications current on Moodle. I keep Moodle running.
-
+GLC staff keep their training and certifications current on a Learner Management system that I built and run day-to-day. 
+- **Redesigned the UI and UX of the old LMS by providing better experience for employees**
 - **Moved it to a new server**, delivered in October 2026
 - **Run it day to day:** Linux, upgrades, security and support
 - **Write its theme and plugins** in PHP
@@ -23,7 +23,7 @@ GLC staff keep their training and certifications current on Moodle. I keep Moodl
 | **UCan Fitness** | A website for a trainer who runs workplace sessions, built to bring in more trial sign-ups | Website design and build |
 | **Imbovane** | A business consultancy's website, and the screens for a portal where clients sign off documents *(in progress)* | Next.js, React, Turborepo |
 
-This code belongs to GLC and the clients, so it isn't public. The projects below will be.
+This code belongs to GLC and the clients, so it isn't public. The projects below will be but references can be made available on request.
 
 ## Projects
 
